@@ -1,0 +1,107 @@
+:root {
+    --avatar-size: 96px;
+    --border-color: black;
+    --gap: 16px;
+    --icon-size: 64px;
+    --background-color: rgb(51, 255, 0);
+    --button-color: rgb(53, 124, 111);
+    --text-color: rgb(0, 0, 0);
+    --body-background-color: rgb(255, 255, 255); 
+    --theme-img: url(images/sunny.png)
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    width: 100%;
+    min-height: 100vh;
+    padding: 24px;
+    background-color: var(--body-background-color);
+}
+
+.theme-toggle {
+    display: none;
+}
+
+.theme-toggle:checked ~ * {
+    --background-color: #16259b;
+    --text-color: white;
+    --body-background-color: rgb(114, 114, 114);
+    --theme-img: url(images/moon.png)
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 20px;
+}
+
+.avatar {
+    width: var(--avatar-size);
+    height: var(--avatar-size);
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.card__header {
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    gap: var(--gap);
+}
+
+.card {
+    background-color: var(--background-color);
+    color: var(--text-color);
+    width: 100%;
+    max-width: 760px;
+    border-radius: 14px;
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: var(--gap);
+    padding: 20px;
+}
+
+.select-fact {
+    display: none;
+}
+
+.btn {
+    display: inline-block;
+    padding: 8px 14px;
+    border-radius: 10px;
+    background: transparent;
+    border: var(--border-color);
+    color: var(--button-color);
+    font-size: 18px;
+    font-weight: 600;
+    margin-right: 8px;
+}
+
+.card_footer {
+    display: flex;
+    justify-content: center;
+    padding-top: 6px;
+    border-top: var(--border-color);
+}
+
+.theme-icon {
+   display: inline-block;
+    width: var(--icon-size);
+    height: var(--icon-size);
+    background-image: var(--theme-img);
+    background-size: contain;
+    cursor: pointer; 
+    position: fixed;
+    top: 20px;
+    right: 20px;
+}

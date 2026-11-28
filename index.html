@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./style.css">
+    <title>Моя визитка</title>
+</head>
+
+<body>
+    <input class="theme-toggle" type="checkbox" id="theme-toggle">
+    <div class="container">
+        <main class="card">
+            <header class="card__header">
+                <img class="avatar" src="./images/avatar.jpg" alt="Аватар пользователя">
+                <div class="title-block">
+                    <h1>Моя визитка</h1>
+                </div>
+            </header>
+            <!-- section.about>h3{Обо мне}+p{[Добавьте немного текста о себе]}+button.btn{Показать факт обо -->
+            <!-- мне}.fact>p{[Ваш интересный факт]} -->
+
+            <section class="about">
+                <article>
+                    <h3>Обо мне</h3>
+                    <p>
+                        Меня зовут Женя. Я учусь в 6 классе и я начинающий разработчик.
+                        Это страница с фактами обо мне.
+                    </p>
+                    <h3 class="subtitle">Факты обо мне</h3>
+                    <select class="select-fact">
+                        <option value="">Факты обо мне</option>
+                        <option value="">Я люблю монтировать видео.</option>
+                        <option value="">Я учу Английский язык с декабря 2024г.</option>
+                        <option value="">Мой любимые предметы в школе это: Английский, математика, русский и биология.
+                        </option>
+                        <option value="">Моя любимая игра Roblox.</option>
+                    </select>
+                    <button class="btn">Показать факт обо мне</button>
+                    <p>
+                        <!-- Факты в случайном порядке выводятся при нажатии на кнопку -->
+                    </p>
+                </article>
+
+            </section>
+            <footer class="card_footer">
+                <div class="footer-content">
+                    <div class="social-links">
+                        <h3 class="title">Мои ссылки</h3>
+                        <p>Ссылка на GitHub:</p>
+                        <a href="https://github.com/evgeshok479-star">GitHub</a>
+                    </div>
+                </div>
+            </footer>
+        </main>
+        <label class="theme-icon" for="theme-toggle"></label>
+    </div>
+
+</body>
+
+</html>

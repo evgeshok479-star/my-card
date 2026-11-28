@@ -1,0 +1,101 @@
+:root {
+    --main-color: #3e2b6f;
+    --background-color: #b1b3b3;
+    --text-in-shape: white;
+    --shape-size: 300px;
+    --p-font-size: 20px;
+    --icon-size: 64px;
+    --theme-img: url(images/moon.png);
+    --box-border-radius: 50%;
+    --box-text-content: "Это круг";
+    --main-text-content: "Темная тема";
+}
+
+body {
+    margin: 0;
+    padding: 0;
+}
+
+.theme-toggle {
+    display: none;
+}
+
+.theme-toggle:checked ~ * {
+    --main-color: #b05c2b;
+    --background-color: #f7f3e8;
+    --theme-img: url(images/sun.png);
+    --box-border-radius: 0%;
+    --box-text-content: "Это квадрат";
+    --main-text-content: "Светлая тема";
+}
+
+.theme-toggle:checked ~ * h1::before {
+    content: var(--main-text-content);
+}
+
+.theme-toggle:checked ~ * .circle::before {
+    content: var(--box-text-content);
+}
+
+.header,
+.container {
+    background-color: var(--background-color);
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 20px;
+}
+
+.logo {
+    width: var(--icon-size);
+    height: var(--icon-size);
+}
+
+h1 {
+    color: var(--main-color);
+}
+
+h1::before {
+    content: var(--main-text-content);
+}
+
+.theme-icon {
+    display: inline-block;
+    width: var(--icon-size);
+    height: var(--icon-size);
+    background-image: var(--theme-img);
+    background-size: contain;
+    cursor: pointer;
+}
+
+.container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.subtitle {
+    color: var(--main-color);
+    font-size: var(--text-in-shape);
+    margin-top: 15px;
+    margin-bottom: 25px;
+}
+
+.circle {
+    width: var(--shape-size);
+    height: var(--shape-size);
+    background-color: var(--main-color);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: var(--box-border-radius);
+    color: var(--text-in-shape);
+    font-size: var(--text-in-shape);
+}
+
+.circle::before {
+    content: var(--box-text-content);
+}
